@@ -1,0 +1,450 @@
+[
+    {
+        "id": "GCC_train_002596828",
+        "image": "GCC_train_002596828.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nOffer a succinct explanation of the picture presented."
+            },
+            {
+                "from": "gpt",
+                "value": "a woman with beads over her index finger holds up her arms in a deliberately peaceful fashion ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002330056",
+        "image": "GCC_train_002330056.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nOffer a succinct explanation of the picture presented."
+            },
+            {
+                "from": "gpt",
+                "value": "denim on textile with suede over the knee boots"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000509843",
+        "image": "GCC_train_000509843.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nShare a concise interpretation of the image provided."
+            },
+            {
+                "from": "gpt",
+                "value": "the swimming pool at night with an up lighter positioned behind the central diving board ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002598942",
+        "image": "GCC_train_002598942.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Share a concise interpretation of the image provided.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "young hare sitting in the grass ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002089396",
+        "image": "GCC_train_002089396.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Present a compact description of the photo's key features.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "politician addresses a crowd , estimated at people , during a campaign rally ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000599829",
+        "image": "GCC_train_000599829.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nRender a clear and concise summary of the photo."
+            },
+            {
+                "from": "gpt",
+                "value": "train loaded with rocks and woods over the bridge illustration"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001931287",
+        "image": "GCC_train_001931287.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Create a compact narrative representing the image presented.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "sardines and other fresh fish for sale at a stall"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002698664",
+        "image": "GCC_train_002698664.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Offer a succinct explanation of the picture presented.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "animal - which easily outnumber - graze on grass below the lookout ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002170401",
+        "image": "GCC_train_002170401.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nSummarize the visual content of the image."
+            },
+            {
+                "from": "gpt",
+                "value": "sailor celebrates winning gold in the race"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002568443",
+        "image": "GCC_train_002568443.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Describe the image concisely.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "a car passes over an old iron bridge in the city during a snow storm"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000728104",
+        "image": "GCC_train_000728104.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Create a compact narrative representing the image presented.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "novelist poses after receiving award for his book ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002768568",
+        "image": "GCC_train_002768568.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Share a concise interpretation of the image provided.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "olympic athlete runs towards the home fans to celebrate giving football team the lead in their final match of the year"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001058838",
+        "image": "GCC_train_001058838.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Relay a brief, clear account of the picture shown.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "risk from all this mould on shower head !"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000163024",
+        "image": "GCC_train_000163024.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Share a concise interpretation of the image provided.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "dressing room - country homes for sale and luxury real estate including horse farms and property in the areas"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000433795",
+        "image": "GCC_train_000433795.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nProvide a brief description of the given image."
+            },
+            {
+                "from": "gpt",
+                "value": "fluffy puppy is lying on a napkin next to pillow in the shape of a heart ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002590450",
+        "image": "GCC_train_002590450.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nDescribe the image concisely."
+            },
+            {
+                "from": "gpt",
+                "value": "cue the envy : this is what eyebrows and eyelashes look like without a stitch of makeup !"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002572616",
+        "image": "GCC_train_002572616.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nGive a short and clear explanation of the subsequent image."
+            },
+            {
+                "from": "gpt",
+                "value": "festive beige background with a bouquet of yellow tulip flowers"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000066339",
+        "image": "GCC_train_000066339.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Describe the image concisely.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "a montage of shots featuring elephant seals on the shore"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000722810",
+        "image": "GCC_train_000722810.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nRelay a brief, clear account of the picture shown."
+            },
+            {
+                "from": "gpt",
+                "value": "view of an opened beach umbrella against a blue sky during a windy day ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001664494",
+        "image": "GCC_train_001664494.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nRender a clear and concise summary of the photo."
+            },
+            {
+                "from": "gpt",
+                "value": "street art painted on the bridge above museum"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002144881",
+        "image": "GCC_train_002144881.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nRelay a brief, clear account of the picture shown."
+            },
+            {
+                "from": "gpt",
+                "value": "mass transportation system the high speed train between city and airport"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001685780",
+        "image": "GCC_train_001685780.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Share a concise interpretation of the image provided.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "actor and environmentalist attend the premiere"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000878361",
+        "image": "GCC_train_000878361.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nDescribe the image concisely."
+            },
+            {
+                "from": "gpt",
+                "value": "a lovely bedroom apartment in albatross"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002504982",
+        "image": "GCC_train_002504982.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nDescribe the image concisely."
+            },
+            {
+                "from": "gpt",
+                "value": "frozen water - lily leaves on the surface of frozen lake"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001086022",
+        "image": "GCC_train_001086022.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nRender a clear and concise summary of the photo."
+            },
+            {
+                "from": "gpt",
+                "value": "bull and bear in the geometric style vector art illustration"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002739224",
+        "image": "GCC_train_002739224.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Create a compact narrative representing the image presented.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "sunset along the coast line ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002606275",
+        "image": "GCC_train_002606275.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nDescribe the image concisely."
+            },
+            {
+                "from": "gpt",
+                "value": "fishing harbour harbor from side an old fishing boat on the coast"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000010709",
+        "image": "GCC_train_000010709.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nProvide a brief description of the given image."
+            },
+            {
+                "from": "gpt",
+                "value": "a small town 's hardware store"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_001695246",
+        "image": "GCC_train_001695246.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Present a compact description of the photo's key features.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "blossoming chestnut tree in spring ."
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002116276",
+        "image": "GCC_train_002116276.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Relay a brief, clear account of the picture shown.\n<image>"
+            },
+            {
+                "from": "gpt",
+                "value": "a man runs , another man walks along the overpass"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_000209251",
+        "image": "GCC_train_000209251.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nSummarize the visual content of the image."
+            },
+            {
+                "from": "gpt",
+                "value": "textures in the sand near a salt lake"
+            }
+        ]
+    },
+    {
+        "id": "GCC_train_002451824",
+        "image": "GCC_train_002451824.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nGive a short and clear explanation of the subsequent image."
+            },
+            {
+                "from": "gpt",
+                "value": "3d man sitting at the table and working on a laptop computer"
+            }
+        ]
+    }
+]
